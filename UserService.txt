@@ -1,2 +1,4 @@
 getting the user data...
 new service is available
+
+new avatar for user
